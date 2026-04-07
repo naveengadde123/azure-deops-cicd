@@ -5,8 +5,12 @@ pool:
   name: Default   # your agent
 
 steps:
-- script: echo "🚀 Pipeline is working successfully!"
-  displayName: 'Print Message'
+- script: |
+    echo "Build Time:"
+    date
+    echo "System Info:"
+    uname -a
+  displayName: 'System Details'
 
 - script: |
     echo "Build started..."
