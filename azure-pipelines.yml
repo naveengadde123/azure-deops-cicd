@@ -1,0 +1,15 @@
+trigger:
+- main
+
+pool:
+  name: Default   # your agent
+
+steps:
+- script: echo "🚀 Pipeline is working successfully!"
+  displayName: 'Print Message'
+
+- script: |
+    echo "Build started..."
+    echo "Running simple demo..."
+    echo "Build completed!"
+  displayName: 'Demo Steps'
